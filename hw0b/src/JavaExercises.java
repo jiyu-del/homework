@@ -5,8 +5,12 @@ public class JavaExercises {
 
     /** Returns an array [1, 2, 3, 4, 5, 6] */
     public static int[] makeDice() {
-        // TODO: Fill in this function.
-        return null;
+        List<Integer> lst = new ArrayList<>();
+        for (int i=1; i<=6; i++) {
+            lst.add(i);
+        }
+        System.out.println(lst);
+        return lst;
     }
 
     /** Returns the order depending on the customer.
